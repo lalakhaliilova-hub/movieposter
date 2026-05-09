@@ -1,0 +1,44 @@
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+}
+
+.poster {
+    text-align: center;
+    background-image: url('https://wallpaperaccess.com/full/4849994.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 80px 20px;
+    box-sizing: border-box;
+}
+
+.basliq {
+    font-size: 80px;
+    font-weight: 900;
+    margin: 0;
+    color: white;
+    
+}
+
+.slogan {
+    font-style: italic;
+    font-weight: 100;
+    font-size: 16px;
+    margin-top: 15px;
+    color:rgb(187, 34, 34)
+}
+
+.rejissor {
+    font-weight: 100;
+    font-size: 14px;
+    color: white;
+}
+    
+.rejissor span {
+    font-weight: 800;
+    color: rgb(197, 15, 15);
+}
